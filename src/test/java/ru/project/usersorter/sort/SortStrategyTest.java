@@ -97,7 +97,6 @@ class SortStrategyTest {
     @MethodSource("integerStrategies")
     void sortsThousandElements(SortStrategy<Integer> strategy) {
         CustomList<Integer> data = new CustomList<>();
-        // Перестановка чисел от 0 до 999 без повторений.
         for (int i = 0; i < 1000; i++) {
             data.add((i * 37) % 1000);
         }

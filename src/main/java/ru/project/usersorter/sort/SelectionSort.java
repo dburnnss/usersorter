@@ -21,7 +21,6 @@ public class SelectionSort<T> implements SortStrategy<T> {
                 }
             }
 
-            // Обмен нужен только тогда, когда найден другой элемент.
             if (minIndex != i) {
                 T temp = data.get(i);
                 data.set(i, data.get(minIndex));

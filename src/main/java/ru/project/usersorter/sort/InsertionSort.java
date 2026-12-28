@@ -16,7 +16,6 @@ public class InsertionSort<T> implements SortStrategy<T> {
             T current = data.get(i);
             int j = i - 1;
 
-            // Сдвигаем элементы, которые должны находиться после current.
             while (j >= 0 && comparator.compare(data.get(j), current) > 0) {
                 data.set(j + 1, data.get(j));
                 j--;
