@@ -24,7 +24,6 @@ public class BubbleSort<T> implements SortStrategy<T> {
                 }
             }
 
-            // Если за проход не было обменов, коллекция уже отсортирована.
             if (!swapped) {
                 break;
             }
