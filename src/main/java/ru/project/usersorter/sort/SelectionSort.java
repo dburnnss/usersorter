@@ -4,6 +4,13 @@ import ru.project.usersorter.collection.CustomList;
 
 import java.util.Comparator;
 
+/**
+ * Сортировка выбором: на каждом шаге ищется минимальный (по компаратору)
+ * элемент неотсортированной части и ставится на текущую позицию.
+ * Время: O(n²) во всех случаях. Дополнительная память: O(1).
+ *
+ * @param <T> тип элементов коллекции
+ */
 public class SelectionSort<T> implements SortStrategy<T> {
 
     @Override

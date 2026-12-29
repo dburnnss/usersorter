@@ -4,6 +4,13 @@ import ru.project.usersorter.collection.CustomList;
 
 import java.util.Comparator;
 
+/**
+ * Сортировка вставками: очередной элемент вставляется на нужную позицию
+ * в уже отсортированной части коллекции.
+ * Время: O(n²), в лучшем случае O(n). Дополнительная память: O(1).
+ *
+ * @param <T> тип элементов коллекции
+ */
 public class InsertionSort<T> implements SortStrategy<T> {
 
     @Override

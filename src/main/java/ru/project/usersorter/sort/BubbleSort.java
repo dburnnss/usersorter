@@ -4,6 +4,13 @@ import ru.project.usersorter.collection.CustomList;
 
 import java.util.Comparator;
 
+/**
+ * Пузырьковая сортировка: соседние элементы меняются местами,
+ * если они расположены в неправильном порядке.
+ * Время: O(n²), в лучшем случае O(n). Дополнительная память: O(1).
+ *
+ * @param <T> тип элементов коллекции
+ */
 public class BubbleSort<T> implements SortStrategy<T> {
 
     @Override
